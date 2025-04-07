@@ -1,15 +1,55 @@
 # Tarea 1
 
-En nuestro caso, realizamos validación revisando si lo solicitado en el enunciado realmente resolvía el problema de gestionar inventario de forma segura, funcional y clara para el usuario. A partir de esto, proponemos una especificación de requerimientos mejorada, basada en lo que realmente necesita una solución funcional:
+### ¿Cómo especificarías mejor el requerimiento? (Validación)
 
-* El sistema debe permitir acceso únicamente a usuarios autenticados.
+En nuestro caso, realizamos validación revisando si lo solicitado en el enunciado realmente resolvía el problema de gestionar inventario de forma segura, funcional y clara para el usuario. A partir de esto, proponemos una especificación de requerimientos mejorada, incluyendo tópicos (basados en supuestos) que necesita una solución funcional:
 
-* Solo un usuario autenticado puede registrar nuevos usuarios.
+**CRUD de Productos**    
+La aplicación debe permitir:
 
-* No se debe permitir ingresar ni actualizar productos con stock negativo ni precios negativos.
+* Crear un producto con los siguientes campos obligatorios:
+    * nombre, descripción, cantidad disponible, precio unitario, categoría.
 
-* Las contraseñas deben almacenarse de forma segura (con hashing).
+* Leer o consultar productos existentes por nombre o categoría.
 
-* Debe existir una validación de datos de entrada para evitar errores en ejecución.
+* Actualizar cualquiera de los campos de un producto existente.
 
-* Se deben generar logs para tener trazabilidad de las acciones importantes.
+* Eliminar productos del inventario.
+    * Se asume que el nombre del producto debe ser único.
+
+**Gestión de Stock**
+
+* El sistema debe permitir aumentar o reducir la cantidad disponible de un producto, simulando una venta o el ingreso de nuevas unidades.
+
+* No se permite reducir el stock por debajo de cero.
+
+**Filtrado y Búsqueda**
+
+* Debe ser posible buscar productos por nombre, categoría o por rango de precios.
+
+**Generación de Reportes**
+
+* La aplicación debe mostrar un reporte con la siguiente información:
+
+   * Cantidad total de productos en inventario.
+
+   * Valor total del inventario (cantidad * precio_unitario por producto).
+
+   * Listado de productos agotados (aquellos con cantidad = 0).
+
+**Autenticación**
+
+* El acceso al sistema debe estar protegido mediante un inicio de sesión con nombre de usuario y contraseña.
+
+* Solo se permite el uso del sistema a usuarios autenticados correctamente.
+
+**Simplicidad de uso**
+
+* Dado que el usuario final solicita una herramienta práctica y funcional, se utiliza una interfaz por consola, con menús claros y navegación simple, sin necesidad de conocimientos técnicos avanzados.
+
+**Persistencia de datos**
+
+* Toda la información del inventario debe persistirse en una base de datos
+
+
+### ¿Cómo asegurarías que el programa cumpla el requerimiento? (Verificación)
