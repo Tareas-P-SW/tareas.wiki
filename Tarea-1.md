@@ -92,4 +92,9 @@ La verificación se centra en confirmar que el producto implementado cumple con 
 
 * **Flujo de administración del código fuente**
     * Para la administración del código fuente, seleccionamos el paradigma Git Flow, ya que ofrece una estructura clara y organizada para manejar el desarrollo colaborativo, permitiendo separar las versiones estables del código (rama main) de las versiones en desarrollo (rama develop). Este enfoque facilita la incorporación de nuevas funcionalidades a través de ramas feature/*, la preparación de entregas mediante release/* y la corrección de errores urgentes con hotfix/*. 
-    * Como parte de la administración, se definieron estas reglas: se activó la protección de ramas en main y develop, de modo que no se pueda hacer push directo a estas ramas. Además, se exigió al menos un revisor/aprobador por cada pull request a main, con el fin de asegurar calidad y revisión cruzada del código. Esto permite validar que los cambios propuestos cumplen con los estándares del proyecto y se alinean con los requerimientos antes de ser integrados al repositorio principal.
+    * Como parte de la administración, se definieron estas reglas: se activó la protección de ramas en main y develop, de modo que no se pueda hacer push directo a estas ramas. Además, se exigió al menos un revisor/aprobador por cada pull request a main, con el fin de asegurar calidad y revisión cruzada del código. Esto permite validar que los cambios propuestos cumplen con los estándares del proyecto y se alinean con los requerimientos antes de ser integrados al repositorio principal.   
+![Screenshot 2025-04-07 183336](https://github.com/user-attachments/assets/c61f6256-3d68-4851-9213-86140af13332)
+
+### Problemas encontrados
+
+### Pruebas
