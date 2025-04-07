@@ -77,3 +77,16 @@ La verificación se centra en confirmar que el producto implementado cumple con 
 
 7. **Base de Datos**
    - Además se revisa el contenido de la base de datos directamente para validar que las operaciones hayan sido las esperadas y sean consistentes.
+
+### Organización
+* **Criterio de organización y división de trabajo**:
+    * Para la sección de definir y llegar a consensos para la realización de los requerimientos y respuestas a las preguntas, se hará de manera conjunta en una reunión presencial para un mejor funcionamiento y dinámica.
+    * Rolando a partir de esto se encargará de la programación de la lógica de requerimientos y de la estructura general de la solución
+    * Andrés se encargará de la sección de pruebas (en su definición) y decisiones sobre la estructura y motor de base de datos.
+
+* **Repositorio y herramientas**
+    * Se creó una organización ubicada en el siguiente [enlace](https://github.com/Tareas-P-SW), y el repositorio en el que se ubica el proyecto está en el siguiente [enlace](https://github.com/Tareas-P-SW/tareas).    
+![Screenshot 2025-04-07 153219](https://github.com/user-attachments/assets/fa1609b3-bbb2-452f-ad8c-099998a92244)    
+    * Además se creó un workspace en Slack para mejorar la comunicación, junto con integrarlo al repositorio ubicado en Github, como se puede ver en la siguiente imagen.    
+![Screenshot 2025-04-07 153545](https://github.com/user-attachments/assets/ca94d17f-6c43-43de-8518-5aeb17ef8f5c)     
+
