@@ -1,6 +1,6 @@
 # Tarea 1
 
-### ¿Cómo especificarías mejor el requerimiento? (Validación)
+## ¿Cómo especificarías mejor el requerimiento? (Validación)
 
 En nuestro caso, realizamos validación revisando si lo solicitado en el enunciado realmente resolvía el problema de gestionar inventario de forma segura, funcional y clara para el usuario. A partir de esto, proponemos una especificación de requerimientos mejorada, incluyendo tópicos (basados en supuestos) que necesita una solución funcional:
 
@@ -52,4 +52,28 @@ La aplicación debe permitir:
 * Toda la información del inventario debe persistirse en una base de datos
 
 
-### ¿Cómo asegurarías que el programa cumpla el requerimiento? (Verificación)
+## ¿Cómo asegurarías que el programa cumpla el requerimiento? (Verificación)
+
+La verificación se centra en confirmar que el producto implementado cumple con lo especificado.
+
+1. **Pruebas Funcionales**
+   - Se realizan pruebas individuales por cada módulo, como por ejemplo en el de "agregar_producto" se verifica que la inserción haya sido correcta; en el de "buscar_producto" se verifican los resultados filtrados y así sucesivamente.
+
+2. **Comparación de Resultados**
+   - Se documenta:
+     - Entrada al sistema
+     - Resultado esperado
+     - Resultado obtenido
+     - Si coincide: éxito, en caso contrario: fallo
+
+4. **Logs**
+   - Se generan registros con timestamp en un archivo .log
+
+5. **Manejo de Excepciones**
+   - Se manejan errores con "try-except" con respecto a la base de datos, con conversiones de datos y con posibles inputs inválidos.
+
+6. **Revisión Cruzada**
+   - Cada integrante ejecuta pruebas sobre el código del otro.
+
+7. **Base de Datos**
+   - Además se revisa el contenido de la base de datos directamente para validar que las operaciones hayan sido las esperadas y sean consistentes.
