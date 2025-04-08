@@ -4,4 +4,4 @@
 * **Andrés Saldias**
 
 ### Índice
-* Tarea 1
+* [Tarea 1](https://github.com/Tareas-P-SW/tareas/wiki/Tarea-1)
