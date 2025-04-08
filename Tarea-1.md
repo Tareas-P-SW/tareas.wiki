@@ -96,5 +96,7 @@ La verificación se centra en confirmar que el producto implementado cumple con 
 ![Screenshot 2025-04-07 183336](https://github.com/user-attachments/assets/c61f6256-3d68-4851-9213-86140af13332)
 
 ### Problemas encontrados
+   * La mayor parte de los problemas fueron principalmente de feedback de la app hacia el usuario, que con algunos arreglos menores pudieron ser solventados de manera efectiva. Algunos detalles de casos absurdos fueron indicados en la seccion de indefiniciones dado a su bajo impacto.
 
 ### Pruebas
+   * Se realizaron 2 grupos de pruebas individuales que posteriormente fueron cruzadas para un segundo ciclo de pruebas, las cuales buscaron mitigar efectivamente los problemas observados durante el ciclo 1. Los datos de estas pruebas y su realizacion pueden ser observados aqui: https://usmcl-my.sharepoint.com/:f:/g/personal/andres_saldiass_usm_cl/EmSFqomlmi1Ehr6B6cQ5Gm8Boh[PS](https://usmcl-my.sharepoint.com/:f:/g/personal/andres_saldiass_usm_cl/EmSFqomlmi1Ehr6B6cQ5Gm8BohPS1UIFk2pJ5MK_4CIIQg?e=bD5iWu)1UIFk2pJ5MK_4CIIQg?e=bD5iWu
